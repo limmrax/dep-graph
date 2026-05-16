@@ -1,0 +1,1898 @@
+[
+  {
+    "from": "List ACL Rules",
+    "to": "Delete ACL Rule",
+    "paramName": "rule_id",
+    "reason": "Delete needs a rule_id obtainable by listing ACL rules first"
+  },
+  {
+    "from": "List ACL Rules",
+    "to": "Get ACL Rule",
+    "paramName": "rule_id",
+    "reason": "Get needs a rule_id from listing rules"
+  },
+  {
+    "from": "List ACL Rules",
+    "to": "Patch ACL Rule",
+    "paramName": "rule_id",
+    "reason": "Patch needs a rule_id from listing rules"
+  },
+  {
+    "from": "List ACL Rules",
+    "to": "Update ACL Rule",
+    "paramName": "rule_id",
+    "reason": "Update needs a rule_id from listing rules"
+  },
+  {
+    "from": "List Google Calendars",
+    "to": "Delete ACL Rule",
+    "paramName": "calendar_id",
+    "reason": "Calendar ID comes from listing calendars"
+  },
+  {
+    "from": "List Google Calendars",
+    "to": "Get ACL Rule",
+    "paramName": "calendar_id",
+    "reason": "Calendar ID comes from listing calendars"
+  },
+  {
+    "from": "List Google Calendars",
+    "to": "Create ACL Rule",
+    "paramName": "calendar_id",
+    "reason": "Calendar ID comes from listing calendars"
+  },
+  {
+    "from": "List Google Calendars",
+    "to": "List ACL Rules",
+    "paramName": "calendarId",
+    "reason": "List ACL rules needs a calendarId"
+  },
+  {
+    "from": "List Google Calendars",
+    "to": "Clear Calendar",
+    "paramName": "calendar_id",
+    "reason": "Clear needs a calendar_id"
+  },
+  {
+    "from": "List Google Calendars",
+    "to": "Delete Calendar",
+    "paramName": "calendar_id",
+    "reason": "Delete needs a calendar_id"
+  },
+  {
+    "from": "List Google Calendars",
+    "to": "Watch Events",
+    "paramName": "calendarId",
+    "reason": "Watch needs a calendarId"
+  },
+  {
+    "from": "List Google Calendars",
+    "to": "List Events",
+    "paramName": "calendarId",
+    "reason": "Events belong to a calendar"
+  },
+  {
+    "from": "List Google Calendars",
+    "to": "Create Event",
+    "paramName": "calendar_id",
+    "reason": "Event creation needs a calendar"
+  },
+  {
+    "from": "List Google Calendars",
+    "to": "Get Single Calendar by ID",
+    "paramName": "calendarId",
+    "reason": "Get calendar needs calendarId"
+  },
+  {
+    "from": "List Google Calendars",
+    "to": "Remove Calendar from List",
+    "paramName": "calendar_id",
+    "reason": "Remove needs calendar_id"
+  },
+  {
+    "from": "List Events",
+    "to": "Get Event",
+    "paramName": "event_id",
+    "reason": "Get event needs an event_id from listing events"
+  },
+  {
+    "from": "List Events",
+    "to": "Delete event",
+    "paramName": "event_id",
+    "reason": "Delete needs an event_id"
+  },
+  {
+    "from": "List Events",
+    "to": "Patch Event",
+    "paramName": "event_id",
+    "reason": "Patch needs an event_id"
+  },
+  {
+    "from": "List Events",
+    "to": "Update Google event",
+    "paramName": "event_id",
+    "reason": "Update needs an event_id"
+  },
+  {
+    "from": "List Events",
+    "to": "Move Event",
+    "paramName": "event_id",
+    "reason": "Move needs an event_id"
+  },
+  {
+    "from": "List Events",
+    "to": "Remove attendee from event",
+    "paramName": "event_id",
+    "reason": "Removing attendee needs an event_id"
+  },
+  {
+    "from": "List Events",
+    "to": "Get Event Instances",
+    "paramName": "eventId",
+    "reason": "Instances need an eventId"
+  },
+  {
+    "from": "List threads",
+    "to": "Fetch Message by Thread ID",
+    "paramName": "thread_id",
+    "reason": "Fetching thread messages needs thread_id"
+  },
+  {
+    "from": "List threads",
+    "to": "Reply to email thread",
+    "paramName": "thread_id",
+    "reason": "Reply needs thread_id"
+  },
+  {
+    "from": "List threads",
+    "to": "Modify thread labels",
+    "paramName": "thread_id",
+    "reason": "Modify needs thread_id"
+  },
+  {
+    "from": "List threads",
+    "to": "Trash thread",
+    "paramName": "thread_id",
+    "reason": "Trash needs thread_id"
+  },
+  {
+    "from": "List threads",
+    "to": "Untrash thread",
+    "paramName": "thread_id",
+    "reason": "Untrash needs thread_id"
+  },
+  {
+    "from": "List threads",
+    "to": "Delete thread",
+    "paramName": "id",
+    "reason": "Delete thread needs id"
+  },
+  {
+    "from": "Fetch emails",
+    "to": "Fetch message by message ID",
+    "paramName": "message_id",
+    "reason": "Fetching message needs message_id"
+  },
+  {
+    "from": "Fetch emails",
+    "to": "Delete message",
+    "paramName": "message_id",
+    "reason": "Delete needs message_id"
+  },
+  {
+    "from": "Fetch emails",
+    "to": "Forward email message",
+    "paramName": "message_id",
+    "reason": "Forward needs message_id"
+  },
+  {
+    "from": "Fetch emails",
+    "to": "Move to Trash",
+    "paramName": "message_id",
+    "reason": "Trash needs message_id"
+  },
+  {
+    "from": "Fetch emails",
+    "to": "Untrash Message",
+    "paramName": "message_id",
+    "reason": "Untrash needs message_id"
+  },
+  {
+    "from": "Fetch emails",
+    "to": "Modify email labels",
+    "paramName": "message_id",
+    "reason": "Modify labels needs message_id"
+  },
+  {
+    "from": "List Drafts",
+    "to": "Get Draft",
+    "paramName": "draft_id",
+    "reason": "Get draft needs draft_id"
+  },
+  {
+    "from": "List Drafts",
+    "to": "Delete Draft",
+    "paramName": "draft_id",
+    "reason": "Delete needs draft_id"
+  },
+  {
+    "from": "List Drafts",
+    "to": "Send Draft",
+    "paramName": "draft_id",
+    "reason": "Send needs draft_id"
+  },
+  {
+    "from": "List Drafts",
+    "to": "Update draft",
+    "paramName": "draft_id",
+    "reason": "Update needs draft_id"
+  },
+  {
+    "from": "List Gmail labels",
+    "to": "Delete label from account (permanent)",
+    "paramName": "label_id",
+    "reason": "Delete label needs label_id"
+  },
+  {
+    "from": "List Gmail labels",
+    "to": "Get label details",
+    "paramName": "id",
+    "reason": "Get details needs id"
+  },
+  {
+    "from": "List Gmail labels",
+    "to": "Update Label",
+    "paramName": "id",
+    "reason": "Update needs id"
+  },
+  {
+    "from": "List Gmail labels",
+    "to": "Patch Label",
+    "paramName": "id",
+    "reason": "Patch needs id"
+  },
+  {
+    "from": "Find file",
+    "to": "Download a file from Google Drive",
+    "paramName": "fileId",
+    "reason": "Download needs fileId from search"
+  },
+  {
+    "from": "Find file",
+    "to": "Delete file",
+    "paramName": "fileId",
+    "reason": "Delete needs fileId"
+  },
+  {
+    "from": "Find file",
+    "to": "Delete folder or file",
+    "paramName": "fileId",
+    "reason": "Delete needs fileId"
+  },
+  {
+    "from": "Find file",
+    "to": "Export Google Workspace file",
+    "paramName": "fileId",
+    "reason": "Export needs fileId"
+  },
+  {
+    "from": "Find file",
+    "to": "Get File Metadata",
+    "paramName": "fileId",
+    "reason": "Metadata needs fileId"
+  },
+  {
+    "from": "Find file",
+    "to": "List File Revisions",
+    "paramName": "fileId",
+    "reason": "Revisions need fileId"
+  },
+  {
+    "from": "Find file",
+    "to": "List Comments",
+    "paramName": "fileId",
+    "reason": "Comments need fileId"
+  },
+  {
+    "from": "Find file",
+    "to": "List Permissions",
+    "paramName": "fileId",
+    "reason": "Permissions need fileId"
+  },
+  {
+    "from": "Find file",
+    "to": "Create Comment",
+    "paramName": "file_id",
+    "reason": "Creating comment needs file_id"
+  },
+  {
+    "from": "Find file",
+    "to": "Create Permission",
+    "paramName": "file_id",
+    "reason": "Creating permission needs file_id"
+  },
+  {
+    "from": "Find file",
+    "to": "Edit File",
+    "paramName": "file_id",
+    "reason": "Editing needs file_id"
+  },
+  {
+    "from": "Find file",
+    "to": "Move File",
+    "paramName": "file_id",
+    "reason": "Moving needs file_id"
+  },
+  {
+    "from": "Find file",
+    "to": "Trash File",
+    "paramName": "file_id",
+    "reason": "Trash needs file_id"
+  },
+  {
+    "from": "Find file",
+    "to": "Untrash File",
+    "paramName": "file_id",
+    "reason": "Untrash needs file_id"
+  },
+  {
+    "from": "Find file",
+    "to": "Copy file with advanced options",
+    "paramName": "fileId",
+    "reason": "Copy needs fileId"
+  },
+  {
+    "from": "Find file",
+    "to": "Export Google Doc as PDF",
+    "paramName": "file_id",
+    "reason": "Export needs file_id"
+  },
+  {
+    "from": "Find file",
+    "to": "List File Labels",
+    "paramName": "file_id",
+    "reason": "Labels need file_id"
+  },
+  {
+    "from": "Find file",
+    "to": "Modify File Labels",
+    "paramName": "file_id",
+    "reason": "Modify labels needs file_id"
+  },
+  {
+    "from": "Create a document",
+    "to": "Get document by id",
+    "paramName": "id",
+    "reason": "Get needs document id"
+  },
+  {
+    "from": "Create a document",
+    "to": "Get document plain text",
+    "paramName": "document_id",
+    "reason": "Get text needs document_id"
+  },
+  {
+    "from": "Create a document",
+    "to": "Update Document Markdown",
+    "paramName": "id",
+    "reason": "Update needs document id"
+  },
+  {
+    "from": "Create a document",
+    "to": "Update existing document",
+    "paramName": "document_id",
+    "reason": "Update needs document_id"
+  },
+  {
+    "from": "Create a document",
+    "to": "Insert Text into Document",
+    "paramName": "document_id",
+    "reason": "Insert needs document_id"
+  },
+  {
+    "from": "Create a document",
+    "to": "Delete Content Range in Document",
+    "paramName": "document_id",
+    "reason": "Delete range needs document_id"
+  },
+  {
+    "from": "Create a document",
+    "to": "Replace All Text in Document",
+    "paramName": "document_id",
+    "reason": "Replace text needs document_id"
+  },
+  {
+    "from": "Create a document",
+    "to": "Create Footer",
+    "paramName": "document_id",
+    "reason": "Footer creation needs document_id"
+  },
+  {
+    "from": "Create a document",
+    "to": "Create Header",
+    "paramName": "documentId",
+    "reason": "Header creation needs documentId"
+  },
+  {
+    "from": "Create a document",
+    "to": "Insert Table in Google Doc",
+    "paramName": "documentId",
+    "reason": "Table insert needs documentId"
+  },
+  {
+    "from": "Search Documents",
+    "to": "Get document by id",
+    "paramName": "id",
+    "reason": "Get needs document id from search"
+  },
+  {
+    "from": "Search Documents",
+    "to": "Copy Google Document",
+    "paramName": "document_id",
+    "reason": "Copy needs document_id"
+  },
+  {
+    "from": "Create a Google Sheet",
+    "to": "Get spreadsheet info",
+    "paramName": "spreadsheet_id",
+    "reason": "Info needs spreadsheet_id"
+  },
+  {
+    "from": "Create a Google Sheet",
+    "to": "Get sheet names",
+    "paramName": "spreadsheet_id",
+    "reason": "Sheet names need spreadsheet_id"
+  },
+  {
+    "from": "Create a Google Sheet",
+    "to": "Get spreadsheet values",
+    "paramName": "spreadsheet_id",
+    "reason": "Values need spreadsheet_id"
+  },
+  {
+    "from": "Create a Google Sheet",
+    "to": "Update spreadsheet values",
+    "paramName": "spreadsheet_id",
+    "reason": "Update needs spreadsheet_id"
+  },
+  {
+    "from": "Create a Google Sheet",
+    "to": "Add Sheet to Existing Spreadsheet",
+    "paramName": "spreadsheet_id",
+    "reason": "Adding sheet needs spreadsheet_id"
+  },
+  {
+    "from": "Create a Google Sheet",
+    "to": "Append Values to Spreadsheet",
+    "paramName": "spreadsheetId",
+    "reason": "Append needs spreadsheetId"
+  },
+  {
+    "from": "Create a Google Sheet",
+    "to": "Create Chart in Google Sheets",
+    "paramName": "spreadsheet_id",
+    "reason": "Chart creation needs spreadsheet_id"
+  },
+  {
+    "from": "Create a Google Sheet",
+    "to": "Batch get spreadsheet",
+    "paramName": "spreadsheet_id",
+    "reason": "Batch get needs spreadsheet_id"
+  },
+  {
+    "from": "Create a Google Sheet",
+    "to": "List Charts in Google Sheets",
+    "paramName": "spreadsheet_id",
+    "reason": "Listing charts needs spreadsheet_id"
+  },
+  {
+    "from": "Create a Google Sheet",
+    "to": "Delete Sheet",
+    "paramName": "spreadsheetId",
+    "reason": "Delete sheet needs spreadsheetId"
+  },
+  {
+    "from": "Search Spreadsheets",
+    "to": "Get spreadsheet info",
+    "paramName": "spreadsheet_id",
+    "reason": "Info needs spreadsheet_id from search"
+  },
+  {
+    "from": "Search Spreadsheets",
+    "to": "Get sheet names",
+    "paramName": "spreadsheet_id",
+    "reason": "Sheet names need spreadsheet_id"
+  },
+  {
+    "from": "Get spreadsheet info",
+    "to": "Delete Sheet",
+    "paramName": "sheetId",
+    "reason": "Delete sheet needs sheetId from spreadsheet info"
+  },
+  {
+    "from": "Create Google Meet Space",
+    "to": "Get Meet details",
+    "paramName": "space_name",
+    "reason": "Get details needs space_name"
+  },
+  {
+    "from": "Create Google Meet Space",
+    "to": "End active conference",
+    "paramName": "space_name",
+    "reason": "End conference needs space_name"
+  },
+  {
+    "from": "Create Google Meet Space",
+    "to": "Update Google Meet Space",
+    "paramName": "name",
+    "reason": "Update needs name"
+  },
+  {
+    "from": "List Conference Records",
+    "to": "Get recordings by conference record ID",
+    "paramName": "conference_record_id",
+    "reason": "Recordings need conference_record_id"
+  },
+  {
+    "from": "List Conference Records",
+    "to": "Get transcripts by conference record ID",
+    "paramName": "conference_record_id",
+    "reason": "Transcripts need conference_record_id"
+  },
+  {
+    "from": "List Conference Records",
+    "to": "List Participants",
+    "paramName": "parent",
+    "reason": "Participants listed by conference parent"
+  },
+  {
+    "from": "List Conference Records",
+    "to": "List Transcript Entries",
+    "paramName": "conference_record_id",
+    "reason": "Entries need conference_record_id"
+  },
+  {
+    "from": "List task lists",
+    "to": "List Tasks",
+    "paramName": "tasklistId",
+    "reason": "Tasks belong to a list"
+  },
+  {
+    "from": "List task lists",
+    "to": "Insert Task",
+    "paramName": "tasklist_id",
+    "reason": "Insert needs tasklist_id"
+  },
+  {
+    "from": "List task lists",
+    "to": "Delete task list",
+    "paramName": "tasklist_id",
+    "reason": "Delete needs tasklist_id"
+  },
+  {
+    "from": "List task lists",
+    "to": "Clear tasks",
+    "paramName": "tasklist",
+    "reason": "Clear needs tasklist id"
+  },
+  {
+    "from": "List task lists",
+    "to": "Patch task list",
+    "paramName": "tasklist_id",
+    "reason": "Patch needs tasklist_id"
+  },
+  {
+    "from": "Create a task list",
+    "to": "List Tasks",
+    "paramName": "tasklistId",
+    "reason": "Tasks belong to new task list"
+  },
+  {
+    "from": "Create a task list",
+    "to": "Insert Task",
+    "paramName": "tasklist_id",
+    "reason": "Insert needs tasklist_id"
+  },
+  {
+    "from": "List Tasks",
+    "to": "Get Task",
+    "paramName": "task_id",
+    "reason": "Get task needs task_id"
+  },
+  {
+    "from": "List Tasks",
+    "to": "Delete task",
+    "paramName": "task_id",
+    "reason": "Delete needs task_id"
+  },
+  {
+    "from": "List Tasks",
+    "to": "Patch Task",
+    "paramName": "task_id",
+    "reason": "Patch needs task_id"
+  },
+  {
+    "from": "List Tasks",
+    "to": "Move Task",
+    "paramName": "task",
+    "reason": "Move needs task id"
+  },
+  {
+    "from": "List Albums",
+    "to": "Get Album",
+    "paramName": "albumId",
+    "reason": "Get album needs albumId"
+  },
+  {
+    "from": "List Albums",
+    "to": "Update Album",
+    "paramName": "albumId",
+    "reason": "Update needs albumId"
+  },
+  {
+    "from": "List Albums",
+    "to": "Add Enrichment",
+    "paramName": "albumId",
+    "reason": "Enrichment needs albumId"
+  },
+  {
+    "from": "List Albums",
+    "to": "Batch Add Media Items",
+    "paramName": "albumId",
+    "reason": "Add media needs albumId"
+  },
+  {
+    "from": "Create Album",
+    "to": "Get Album",
+    "paramName": "albumId",
+    "reason": "Get needs albumId after creation"
+  },
+  {
+    "from": "Autocomplete Place Predictions",
+    "to": "Get Place Details",
+    "paramName": "name",
+    "reason": "Place details need place name/id from autocomplete"
+  },
+  {
+    "from": "Text Search",
+    "to": "Get Place Details",
+    "paramName": "name",
+    "reason": "Place details need place resource name from search"
+  },
+  {
+    "from": "Nearby search",
+    "to": "Get Place Details",
+    "paramName": "name",
+    "reason": "Place details need place resource name"
+  },
+  {
+    "from": "List Comments",
+    "to": "Delete Comment",
+    "paramName": "comment_id",
+    "reason": "Delete needs comment_id"
+  },
+  {
+    "from": "List Comments",
+    "to": "Update Comment",
+    "paramName": "comment_id",
+    "reason": "Update needs comment_id"
+  },
+  {
+    "from": "List Comments",
+    "to": "Get Comment",
+    "paramName": "commentId",
+    "reason": "Get needs commentId"
+  },
+  {
+    "from": "List Comments",
+    "to": "List Replies to Comment",
+    "paramName": "comment_id",
+    "reason": "Replies need comment_id"
+  },
+  {
+    "from": "List Comments",
+    "to": "Create Reply",
+    "paramName": "comment_id",
+    "reason": "Reply needs comment_id"
+  },
+  {
+    "from": "List Permissions",
+    "to": "Delete Permission",
+    "paramName": "permission_id",
+    "reason": "Delete needs permission_id"
+  },
+  {
+    "from": "List Permissions",
+    "to": "Get Permission",
+    "paramName": "permission_id",
+    "reason": "Get needs permission_id"
+  },
+  {
+    "from": "List Permissions",
+    "to": "Patch Permission",
+    "paramName": "permission_id",
+    "reason": "Patch needs permission_id"
+  },
+  {
+    "from": "List File Revisions",
+    "to": "Get Revision",
+    "paramName": "revision_id",
+    "reason": "Get revision needs revision_id"
+  },
+  {
+    "from": "List File Revisions",
+    "to": "Delete Revision",
+    "paramName": "revision_id",
+    "reason": "Delete needs revision_id"
+  },
+  {
+    "from": "List Shared Drives",
+    "to": "Get Shared Drive",
+    "paramName": "drive_id",
+    "reason": "Get drive needs drive_id"
+  },
+  {
+    "from": "List Shared Drives",
+    "to": "Hide Shared Drive",
+    "paramName": "drive_id",
+    "reason": "Hide needs drive_id"
+  },
+  {
+    "from": "List Shared Drives",
+    "to": "Delete Shared Drive",
+    "paramName": "driveId",
+    "reason": "Delete needs driveId"
+  },
+  {
+    "from": "List Shared Drives",
+    "to": "Update Shared Drive",
+    "paramName": "driveId",
+    "reason": "Update needs driveId"
+  },
+  {
+    "from": "List Gmail filters",
+    "to": "Delete Gmail filter",
+    "paramName": "filter_id",
+    "reason": "Delete needs filter_id"
+  },
+  {
+    "from": "List Gmail filters",
+    "to": "Get Gmail filter",
+    "paramName": "id",
+    "reason": "Get needs id"
+  },
+  {
+    "from": "List Accounts (v1beta)",
+    "to": "List Property",
+    "paramName": "filter",
+    "reason": "Properties are filtered by account"
+  },
+  {
+    "from": "List Account Summaries",
+    "to": "Run Report",
+    "paramName": "property",
+    "reason": "Report needs property from account summaries"
+  },
+  {
+    "from": "List Account Summaries",
+    "to": "Run Realtime Report",
+    "paramName": "property",
+    "reason": "Realtime report needs property"
+  },
+  {
+    "from": "Create Tiles Session",
+    "to": "Get 2D Map Tile",
+    "paramName": "session",
+    "reason": "Get tile needs session token"
+  },
+  {
+    "from": "List send-as aliases",
+    "to": "List S/MIME configs",
+    "paramName": "send_as_email",
+    "reason": "S/MIME configs need send_as_email"
+  },
+  {
+    "from": "List send-as aliases",
+    "to": "Get send-as alias",
+    "paramName": "send_as_email",
+    "reason": "Get alias needs send_as_email"
+  },
+  {
+    "from": "List send-as aliases",
+    "to": "Patch send-as alias",
+    "paramName": "send_as_email",
+    "reason": "Patch needs send_as_email"
+  },
+  {
+    "from": "List Audience Exports",
+    "to": "Query Audience Export",
+    "paramName": "name",
+    "reason": "Query needs export name"
+  },
+  {
+    "from": "Create Audience Export",
+    "to": "Query Audience Export",
+    "paramName": "name",
+    "reason": "Query needs export name after creation"
+  },
+  {
+    "from": "List Report Tasks",
+    "to": "Query Report Task",
+    "paramName": "name",
+    "reason": "Query needs report task name"
+  },
+  {
+    "from": "Create Report Task",
+    "to": "Query Report Task",
+    "paramName": "name",
+    "reason": "Query needs report task name"
+  },
+  {
+    "from": "Find folder",
+    "to": "Find file",
+    "paramName": "parentId",
+    "reason": "File search can use folder as parent"
+  },
+  {
+    "from": "Create a folder",
+    "to": "Find file",
+    "paramName": "parentId",
+    "reason": "Search files in created folder"
+  },
+  {
+    "from": "Geocode Address With Query",
+    "to": "Reverse Geocode Location",
+    "paramName": "latitude",
+    "reason": "Reverse geocode needs lat/lng from forward geocode"
+  },
+  {
+    "from": "Geocode Address With Query",
+    "to": "Nearby search",
+    "paramName": "latitude",
+    "reason": "Nearby search needs lat/lng from geocode"
+  },
+  {
+    "from": "Geocode Address With Query",
+    "to": "Get Route",
+    "paramName": "origin_address",
+    "reason": "Route can use geocoded address"
+  },
+  {
+    "from": "List Gmail history",
+    "to": "Fetch message by message ID",
+    "paramName": "message_id",
+    "reason": "History contains message IDs"
+  },
+  {
+    "from": "Create Slides from Markdown",
+    "to": "Update Presentation (Batch/Markdown)",
+    "paramName": "presentationId",
+    "reason": "Update needs presentationId from creation"
+  },
+  {
+    "from": "Create Google Slides Presentation",
+    "to": "Update Presentation (Batch/Markdown)",
+    "paramName": "presentationId",
+    "reason": "Update needs presentationId"
+  },
+  {
+    "from": "Create Google Slides Presentation",
+    "to": "Get Presentation Page",
+    "paramName": "presentationId",
+    "reason": "Get page needs presentationId"
+  },
+  {
+    "from": "List repositories for the authenticated user",
+    "to": "Get a repository",
+    "paramName": "repo",
+    "reason": "Get repository needs repo name"
+  },
+  {
+    "from": "List repositories for the authenticated user",
+    "to": "List branches",
+    "paramName": "repo",
+    "reason": "List branches needs repo"
+  },
+  {
+    "from": "List repositories for the authenticated user",
+    "to": "List commits",
+    "paramName": "repo",
+    "reason": "List commits needs repo"
+  },
+  {
+    "from": "List repositories for the authenticated user",
+    "to": "List repository issues",
+    "paramName": "repo",
+    "reason": "Issues need repo"
+  },
+  {
+    "from": "List repositories for the authenticated user",
+    "to": "List pull requests",
+    "paramName": "repo",
+    "reason": "PRs need repo"
+  },
+  {
+    "from": "List repositories for the authenticated user",
+    "to": "List releases",
+    "paramName": "repo",
+    "reason": "Releases need repo"
+  },
+  {
+    "from": "Find Repositories",
+    "to": "Get a repository",
+    "paramName": "repo",
+    "reason": "Get details needs repo name from search"
+  },
+  {
+    "from": "Find Repositories",
+    "to": "List branches",
+    "paramName": "repo",
+    "reason": "List branches needs repo from search"
+  },
+  {
+    "from": "Find Repositories",
+    "to": "List commits",
+    "paramName": "repo",
+    "reason": "List commits needs repo"
+  },
+  {
+    "from": "Find Repositories",
+    "to": "List pull requests",
+    "paramName": "repo",
+    "reason": "PRs need repo from search"
+  },
+  {
+    "from": "Find Repositories",
+    "to": "List repository issues",
+    "paramName": "repo",
+    "reason": "Issues need repo from search"
+  },
+  {
+    "from": "Find Repositories",
+    "to": "List releases",
+    "paramName": "repo",
+    "reason": "Releases need repo from search"
+  },
+  {
+    "from": "List branches",
+    "to": "Get a branch",
+    "paramName": "branch",
+    "reason": "Get branch needs branch name"
+  },
+  {
+    "from": "List branches",
+    "to": "Get branch protection",
+    "paramName": "branch",
+    "reason": "Protection needs branch name"
+  },
+  {
+    "from": "List branches",
+    "to": "Create a pull request",
+    "paramName": "base",
+    "reason": "PR base branch comes from listing branches"
+  },
+  {
+    "from": "List branches",
+    "to": "Merge a branch",
+    "paramName": "base",
+    "reason": "Merge needs base branch name"
+  },
+  {
+    "from": "List branches",
+    "to": "Delete admin branch protection",
+    "paramName": "branch",
+    "reason": "Delete protection needs branch name"
+  },
+  {
+    "from": "List pull requests",
+    "to": "Get a pull request",
+    "paramName": "pull_number",
+    "reason": "Get PR needs pull_number"
+  },
+  {
+    "from": "List pull requests",
+    "to": "Merge a pull request",
+    "paramName": "pull_number",
+    "reason": "Merge needs pull_number"
+  },
+  {
+    "from": "List pull requests",
+    "to": "List commits on a pull request",
+    "paramName": "pull_number",
+    "reason": "Commits need pull_number"
+  },
+  {
+    "from": "List pull requests",
+    "to": "List review comments on a pull request",
+    "paramName": "pull_number",
+    "reason": "Comments need pull_number"
+  },
+  {
+    "from": "List pull requests",
+    "to": "Create a review for a pull request",
+    "paramName": "pull_number",
+    "reason": "Review needs pull_number"
+  },
+  {
+    "from": "List pull requests",
+    "to": "List reviews for a pull request",
+    "paramName": "pull_number",
+    "reason": "Reviews need pull_number"
+  },
+  {
+    "from": "List pull requests",
+    "to": "Update a pull request",
+    "paramName": "pull_number",
+    "reason": "Update needs pull_number"
+  },
+  {
+    "from": "List pull requests",
+    "to": "List pull requests files",
+    "paramName": "pull_number",
+    "reason": "Files need pull_number"
+  },
+  {
+    "from": "List repository issues",
+    "to": "Get an issue",
+    "paramName": "issue_number",
+    "reason": "Get issue needs issue_number"
+  },
+  {
+    "from": "List repository issues",
+    "to": "Update an issue",
+    "paramName": "issue_number",
+    "reason": "Update needs issue_number"
+  },
+  {
+    "from": "List repository issues",
+    "to": "Lock an issue",
+    "paramName": "issue_number",
+    "reason": "Lock needs issue_number"
+  },
+  {
+    "from": "List repository issues",
+    "to": "List issue comments",
+    "paramName": "issue_number",
+    "reason": "Comments need issue_number"
+  },
+  {
+    "from": "List repository issues",
+    "to": "Create an issue comment",
+    "paramName": "issue_number",
+    "reason": "Create comment needs issue_number"
+  },
+  {
+    "from": "List repository issues",
+    "to": "Add assignees to an issue",
+    "paramName": "issue_number",
+    "reason": "Assign needs issue_number"
+  },
+  {
+    "from": "List repository issues",
+    "to": "Add labels to an issue",
+    "paramName": "issue_number",
+    "reason": "Labels need issue_number"
+  },
+  {
+    "from": "List repository issues",
+    "to": "List labels for an issue",
+    "paramName": "issue_number",
+    "reason": "Labels need issue_number"
+  },
+  {
+    "from": "List releases",
+    "to": "Get a release",
+    "paramName": "release_id",
+    "reason": "Get release needs release_id"
+  },
+  {
+    "from": "List releases",
+    "to": "Update a release",
+    "paramName": "release_id",
+    "reason": "Update needs release_id"
+  },
+  {
+    "from": "List releases",
+    "to": "Delete a release",
+    "paramName": "release_id",
+    "reason": "Delete needs release_id"
+  },
+  {
+    "from": "List releases",
+    "to": "List release assets",
+    "paramName": "release_id",
+    "reason": "Assets need release_id"
+  },
+  {
+    "from": "List releases",
+    "to": "Upload a release asset",
+    "paramName": "release_id",
+    "reason": "Upload needs release_id"
+  },
+  {
+    "from": "Create a release",
+    "to": "Upload a release asset",
+    "paramName": "release_id",
+    "reason": "Upload needs release_id from creation"
+  },
+  {
+    "from": "List commits",
+    "to": "Get a commit",
+    "paramName": "ref",
+    "reason": "Get commit needs ref/SHA from listing"
+  },
+  {
+    "from": "List commits",
+    "to": "Create a commit comment",
+    "paramName": "commit_sha",
+    "reason": "Comment needs commit_sha"
+  },
+  {
+    "from": "List commits",
+    "to": "List commit comments",
+    "paramName": "commit_sha",
+    "reason": "Comments need commit_sha"
+  },
+  {
+    "from": "List commits",
+    "to": "Get commit statuses",
+    "paramName": "ref",
+    "reason": "Statuses need ref"
+  },
+  {
+    "from": "List commits",
+    "to": "Create a commit status",
+    "paramName": "sha",
+    "reason": "Status needs SHA"
+  },
+  {
+    "from": "List commits",
+    "to": "Compare two commits",
+    "paramName": "basehead",
+    "reason": "Compare needs commit refs"
+  },
+  {
+    "from": "Search issues and pull requests",
+    "to": "Get an issue",
+    "paramName": "issue_number",
+    "reason": "Get issue needs issue_number from search"
+  },
+  {
+    "from": "Search issues and pull requests",
+    "to": "Create an issue comment",
+    "paramName": "issue_number",
+    "reason": "Comment needs issue_number"
+  },
+  {
+    "from": "List organizations",
+    "to": "Get an organization",
+    "paramName": "org",
+    "reason": "Get org needs org name"
+  },
+  {
+    "from": "List organizations",
+    "to": "List organization members",
+    "paramName": "org",
+    "reason": "Members need org"
+  },
+  {
+    "from": "List organizations",
+    "to": "List organization repositories",
+    "paramName": "org",
+    "reason": "Repos need org"
+  },
+  {
+    "from": "List organizations",
+    "to": "List teams",
+    "paramName": "org",
+    "reason": "Teams need org"
+  },
+  {
+    "from": "List teams",
+    "to": "Get a team by name",
+    "paramName": "team_slug",
+    "reason": "Get team needs team_slug"
+  },
+  {
+    "from": "List teams",
+    "to": "List team members",
+    "paramName": "team_slug",
+    "reason": "Members need team_slug"
+  },
+  {
+    "from": "List teams",
+    "to": "List team repositories",
+    "paramName": "team_slug",
+    "reason": "Repos need team_slug"
+  },
+  {
+    "from": "List teams",
+    "to": "Add or update team membership for a user",
+    "paramName": "team_slug",
+    "reason": "Membership needs team_slug"
+  },
+  {
+    "from": "List teams",
+    "to": "Delete a team",
+    "paramName": "team_slug",
+    "reason": "Delete needs team_slug"
+  },
+  {
+    "from": "List teams",
+    "to": "Update a team",
+    "paramName": "team_slug",
+    "reason": "Update needs team_slug"
+  },
+  {
+    "from": "List workflow runs for a repository",
+    "to": "Get a workflow run",
+    "paramName": "run_id",
+    "reason": "Get run needs run_id"
+  },
+  {
+    "from": "List workflow runs for a repository",
+    "to": "Cancel a workflow run",
+    "paramName": "run_id",
+    "reason": "Cancel needs run_id"
+  },
+  {
+    "from": "List workflow runs for a repository",
+    "to": "Delete a workflow run",
+    "paramName": "run_id",
+    "reason": "Delete needs run_id"
+  },
+  {
+    "from": "List workflow runs for a repository",
+    "to": "Download workflow run logs",
+    "paramName": "run_id",
+    "reason": "Logs need run_id"
+  },
+  {
+    "from": "List workflow runs for a repository",
+    "to": "List jobs for a workflow run",
+    "paramName": "run_id",
+    "reason": "Jobs need run_id"
+  },
+  {
+    "from": "List workflow runs for a repository",
+    "to": "List workflow run artifacts",
+    "paramName": "run_id",
+    "reason": "Artifacts need run_id"
+  },
+  {
+    "from": "List jobs for a workflow run",
+    "to": "Get a job for a workflow run",
+    "paramName": "job_id",
+    "reason": "Get job needs job_id"
+  },
+  {
+    "from": "List jobs for a workflow run",
+    "to": "Download job logs for a workflow run",
+    "paramName": "job_id",
+    "reason": "Logs need job_id"
+  },
+  {
+    "from": "List gists for the authenticated user",
+    "to": "Get a gist",
+    "paramName": "gist_id",
+    "reason": "Get gist needs gist_id"
+  },
+  {
+    "from": "List gists for the authenticated user",
+    "to": "Update a gist",
+    "paramName": "gist_id",
+    "reason": "Update needs gist_id"
+  },
+  {
+    "from": "List gists for the authenticated user",
+    "to": "Delete a gist",
+    "paramName": "gist_id",
+    "reason": "Delete needs gist_id"
+  },
+  {
+    "from": "List gists for the authenticated user",
+    "to": "List gist comments",
+    "paramName": "gist_id",
+    "reason": "Comments need gist_id"
+  },
+  {
+    "from": "List gists for the authenticated user",
+    "to": "Create a gist comment",
+    "paramName": "gist_id",
+    "reason": "Create comment needs gist_id"
+  },
+  {
+    "from": "Create a gist",
+    "to": "Get a gist",
+    "paramName": "gist_id",
+    "reason": "Get gist needs gist_id from creation"
+  },
+  {
+    "from": "List gist comments",
+    "to": "Get a gist comment",
+    "paramName": "comment_id",
+    "reason": "Get comment needs comment_id"
+  },
+  {
+    "from": "List gist comments",
+    "to": "Delete a gist comment",
+    "paramName": "comment_id",
+    "reason": "Delete needs comment_id"
+  },
+  {
+    "from": "List gist comments",
+    "to": "Update a gist comment",
+    "paramName": "comment_id",
+    "reason": "Update needs comment_id"
+  },
+  {
+    "from": "List artifacts for a repository",
+    "to": "Get an artifact",
+    "paramName": "artifact_id",
+    "reason": "Get artifact needs artifact_id"
+  },
+  {
+    "from": "List artifacts for a repository",
+    "to": "Delete an artifact",
+    "paramName": "artifact_id",
+    "reason": "Delete needs artifact_id"
+  },
+  {
+    "from": "List artifacts for a repository",
+    "to": "Download an artifact",
+    "paramName": "artifact_id",
+    "reason": "Download needs artifact_id"
+  },
+  {
+    "from": "Get an organization public key",
+    "to": "Create or update an organization secret",
+    "paramName": "key_id",
+    "reason": "Encrypting secret needs public key_id"
+  },
+  {
+    "from": "Get a repository public key",
+    "to": "Create or update a repository secret",
+    "paramName": "key_id",
+    "reason": "Encrypting secret needs public key_id"
+  },
+  {
+    "from": "Get an environment public key",
+    "to": "Create or update an environment secret",
+    "paramName": "key_id",
+    "reason": "Encrypting secret needs public key_id"
+  },
+  {
+    "from": "List organization secrets",
+    "to": "Get an organization secret",
+    "paramName": "secret_name",
+    "reason": "Get secret needs secret_name"
+  },
+  {
+    "from": "List organization secrets",
+    "to": "Delete an organization secret",
+    "paramName": "secret_name",
+    "reason": "Delete needs secret_name"
+  },
+  {
+    "from": "List repository secrets",
+    "to": "Get a repository secret",
+    "paramName": "secret_name",
+    "reason": "Get needs secret_name"
+  },
+  {
+    "from": "List repository secrets",
+    "to": "Delete a repository secret",
+    "paramName": "secret_name",
+    "reason": "Delete needs secret_name"
+  },
+  {
+    "from": "List milestones",
+    "to": "Get a milestone",
+    "paramName": "milestone_number",
+    "reason": "Get milestone needs milestone_number"
+  },
+  {
+    "from": "List milestones",
+    "to": "Update a milestone",
+    "paramName": "milestone_number",
+    "reason": "Update needs milestone_number"
+  },
+  {
+    "from": "List milestones",
+    "to": "Delete a milestone",
+    "paramName": "milestone_number",
+    "reason": "Delete needs milestone_number"
+  },
+  {
+    "from": "List deployments",
+    "to": "Get a deployment",
+    "paramName": "deployment_id",
+    "reason": "Get deployment needs deployment_id"
+  },
+  {
+    "from": "List deployments",
+    "to": "Delete a deployment",
+    "paramName": "deployment_id",
+    "reason": "Delete needs deployment_id"
+  },
+  {
+    "from": "List deployments",
+    "to": "List deployment statuses",
+    "paramName": "deployment_id",
+    "reason": "Statuses need deployment_id"
+  },
+  {
+    "from": "Create a deployment",
+    "to": "Create a deployment status",
+    "paramName": "deployment_id",
+    "reason": "Status needs deployment_id"
+  },
+  {
+    "from": "List notifications for authenticated user",
+    "to": "Get a thread",
+    "paramName": "thread_id",
+    "reason": "Get thread needs thread_id"
+  },
+  {
+    "from": "List notifications for authenticated user",
+    "to": "Mark a thread as read",
+    "paramName": "thread_id",
+    "reason": "Mark needs thread_id"
+  },
+  {
+    "from": "List notifications for authenticated user",
+    "to": "Delete a thread subscription",
+    "paramName": "thread_id",
+    "reason": "Delete sub needs thread_id"
+  },
+  {
+    "from": "Get a repository",
+    "to": "List branches",
+    "paramName": "repo",
+    "reason": "Branches belong to repository"
+  },
+  {
+    "from": "Get a repository",
+    "to": "List commits",
+    "paramName": "repo",
+    "reason": "Commits belong to repository"
+  },
+  {
+    "from": "Get a repository",
+    "to": "Create a release",
+    "paramName": "repo",
+    "reason": "Release needs repo"
+  },
+  {
+    "from": "Get a repository",
+    "to": "Create a deployment",
+    "paramName": "repo",
+    "reason": "Deployment needs repo"
+  },
+  {
+    "from": "Create a tag object",
+    "to": "Create a release",
+    "paramName": "tag_name",
+    "reason": "Release references tag name"
+  },
+  {
+    "from": "List labels for a repository",
+    "to": "Get a label",
+    "paramName": "name",
+    "reason": "Get label needs name"
+  },
+  {
+    "from": "List labels for a repository",
+    "to": "Update a label",
+    "paramName": "name",
+    "reason": "Update needs name"
+  },
+  {
+    "from": "List labels for a repository",
+    "to": "Delete a label",
+    "paramName": "name",
+    "reason": "Delete needs name"
+  },
+  {
+    "from": "List check runs for a git ref",
+    "to": "Get a check run",
+    "paramName": "check_run_id",
+    "reason": "Get check run needs check_run_id"
+  },
+  {
+    "from": "List check runs for a git ref",
+    "to": "Update a check run",
+    "paramName": "check_run_id",
+    "reason": "Update needs check_run_id"
+  },
+  {
+    "from": "List check suites for a git reference",
+    "to": "Get a check suite",
+    "paramName": "check_suite_id",
+    "reason": "Get suite needs check_suite_id"
+  },
+  {
+    "from": "List environments",
+    "to": "Get an environment",
+    "paramName": "environment_name",
+    "reason": "Get environment needs name"
+  },
+  {
+    "from": "List environments",
+    "to": "Delete an environment",
+    "paramName": "environment_name",
+    "reason": "Delete needs name"
+  },
+  {
+    "from": "List environments",
+    "to": "List environment secrets",
+    "paramName": "environment_name",
+    "reason": "Secrets need environment_name"
+  },
+  {
+    "from": "List environments",
+    "to": "List environment variables",
+    "paramName": "environment_name",
+    "reason": "Variables need environment_name"
+  },
+  {
+    "from": "Create or update an environment",
+    "to": "Create or update an environment secret",
+    "paramName": "environment_name",
+    "reason": "Secret needs environment_name"
+  },
+  {
+    "from": "Create or update an environment",
+    "to": "Create an environment variable",
+    "paramName": "environment_name",
+    "reason": "Variable needs environment_name"
+  },
+  {
+    "from": "List deploy keys",
+    "to": "Get a deploy key",
+    "paramName": "key_id",
+    "reason": "Get key needs key_id"
+  },
+  {
+    "from": "List deploy keys",
+    "to": "Delete a deploy key",
+    "paramName": "key_id",
+    "reason": "Delete needs key_id"
+  },
+  {
+    "from": "List repository webhooks",
+    "to": "Get a repository webhook",
+    "paramName": "hook_id",
+    "reason": "Get webhook needs hook_id"
+  },
+  {
+    "from": "List repository webhooks",
+    "to": "Delete a repository webhook",
+    "paramName": "hook_id",
+    "reason": "Delete needs hook_id"
+  },
+  {
+    "from": "List repository webhooks",
+    "to": "Update a repository webhook",
+    "paramName": "hook_id",
+    "reason": "Update needs hook_id"
+  },
+  {
+    "from": "List organization webhooks",
+    "to": "Get an organization webhook",
+    "paramName": "hook_id",
+    "reason": "Get webhook needs hook_id"
+  },
+  {
+    "from": "List organization webhooks",
+    "to": "Delete an organization webhook",
+    "paramName": "hook_id",
+    "reason": "Delete needs hook_id"
+  },
+  {
+    "from": "Search users",
+    "to": "Get a user",
+    "paramName": "username",
+    "reason": "Get user details needs username from search"
+  },
+  {
+    "from": "Search users",
+    "to": "List repositories for a user",
+    "paramName": "username",
+    "reason": "List repos needs username"
+  },
+  {
+    "from": "Get a user",
+    "to": "List repositories for a user",
+    "paramName": "username",
+    "reason": "List repos needs username"
+  },
+  {
+    "from": "List issue comments",
+    "to": "Get an issue comment",
+    "paramName": "comment_id",
+    "reason": "Get comment needs comment_id"
+  },
+  {
+    "from": "List issue comments",
+    "to": "Update an issue comment",
+    "paramName": "comment_id",
+    "reason": "Update needs comment_id"
+  },
+  {
+    "from": "List issue comments",
+    "to": "Delete an issue comment",
+    "paramName": "comment_id",
+    "reason": "Delete needs comment_id"
+  },
+  {
+    "from": "List review comments on a pull request",
+    "to": "Get a review comment for a pull request",
+    "paramName": "comment_id",
+    "reason": "Get comment needs comment_id"
+  },
+  {
+    "from": "List review comments on a pull request",
+    "to": "Delete a review comment for a pull request",
+    "paramName": "comment_id",
+    "reason": "Delete needs comment_id"
+  },
+  {
+    "from": "List review comments on a pull request",
+    "to": "Update a review comment for a pull request",
+    "paramName": "comment_id",
+    "reason": "Update needs comment_id"
+  },
+  {
+    "from": "List reviews for a pull request",
+    "to": "Get a review for a pull request",
+    "paramName": "review_id",
+    "reason": "Get review needs review_id"
+  },
+  {
+    "from": "List reviews for a pull request",
+    "to": "Submit a review for a pull request",
+    "paramName": "review_id",
+    "reason": "Submit needs review_id"
+  },
+  {
+    "from": "List reviews for a pull request",
+    "to": "Dismiss a review for a pull request",
+    "paramName": "review_id",
+    "reason": "Dismiss needs review_id"
+  },
+  {
+    "from": "List forks",
+    "to": "Sync a fork branch with the upstream repository",
+    "paramName": "branch",
+    "reason": "Sync needs branch name"
+  },
+  {
+    "from": "Create a fork",
+    "to": "Sync a fork branch with the upstream repository",
+    "paramName": "branch",
+    "reason": "Sync needs branch of the fork"
+  },
+  {
+    "from": "List repository rule suites",
+    "to": "Get a repository rule suite",
+    "paramName": "rule_suite_id",
+    "reason": "Get rule suite needs rule_suite_id"
+  },
+  {
+    "from": "Get all repository rulesets",
+    "to": "Get a repository ruleset",
+    "paramName": "ruleset_id",
+    "reason": "Get ruleset needs ruleset_id"
+  },
+  {
+    "from": "Get all repository rulesets",
+    "to": "Delete a repository ruleset",
+    "paramName": "ruleset_id",
+    "reason": "Delete needs ruleset_id"
+  },
+  {
+    "from": "Get all repository rulesets",
+    "to": "Update a repository ruleset",
+    "paramName": "ruleset_id",
+    "reason": "Update needs ruleset_id"
+  },
+  {
+    "from": "List code scanning alerts for a repository",
+    "to": "Get a code scanning alert",
+    "paramName": "alert_number",
+    "reason": "Get alert needs alert_number"
+  },
+  {
+    "from": "List code scanning alerts for a repository",
+    "to": "Update a code scanning alert",
+    "paramName": "alert_number",
+    "reason": "Update needs alert_number"
+  },
+  {
+    "from": "List code scanning analyses for a repository",
+    "to": "Get a code scanning analysis for a repository",
+    "paramName": "analysis_id",
+    "reason": "Get analysis needs analysis_id"
+  },
+  {
+    "from": "List code scanning analyses for a repository",
+    "to": "Delete a code scanning analysis from a repository",
+    "paramName": "analysis_id",
+    "reason": "Delete needs analysis_id"
+  },
+  {
+    "from": "List organization projects",
+    "to": "List project columns",
+    "paramName": "project_id",
+    "reason": "Columns need project_id"
+  },
+  {
+    "from": "List organization projects",
+    "to": "Delete a project",
+    "paramName": "project_id",
+    "reason": "Delete needs project_id"
+  },
+  {
+    "from": "Create an organization project",
+    "to": "List project columns",
+    "paramName": "project_id",
+    "reason": "Columns need project_id"
+  },
+  {
+    "from": "List project columns",
+    "to": "List project cards (Classic - Deprecated)",
+    "paramName": "column_id",
+    "reason": "Cards need column_id"
+  },
+  {
+    "from": "List project columns",
+    "to": "Create a project card",
+    "paramName": "column_id",
+    "reason": "Create card needs column_id"
+  },
+  {
+    "from": "List project cards (Classic - Deprecated)",
+    "to": "Get a project card",
+    "paramName": "card_id",
+    "reason": "Get card needs card_id"
+  },
+  {
+    "from": "Create a codespace in a repository",
+    "to": "Start a codespace for the authenticated user",
+    "paramName": "codespace_name",
+    "reason": "Start needs codespace_name"
+  },
+  {
+    "from": "Create a codespace in a repository",
+    "to": "Stop a codespace for the authenticated user",
+    "paramName": "codespace_name",
+    "reason": "Stop needs codespace_name"
+  },
+  {
+    "from": "List codespaces for the authenticated user",
+    "to": "Get a codespace for the authenticated user",
+    "paramName": "codespace_name",
+    "reason": "Get codespace needs codespace_name"
+  },
+  {
+    "from": "List codespaces for the authenticated user",
+    "to": "Delete a codespace for the authenticated user",
+    "paramName": "codespace_name",
+    "reason": "Delete needs codespace_name"
+  },
+  {
+    "from": "List codespaces for the authenticated user",
+    "to": "Start a codespace for the authenticated user",
+    "paramName": "codespace_name",
+    "reason": "Start needs codespace_name"
+  },
+  {
+    "from": "List codespaces for the authenticated user",
+    "to": "Stop a codespace for the authenticated user",
+    "paramName": "codespace_name",
+    "reason": "Stop needs codespace_name"
+  },
+  {
+    "from": "List codespaces for the authenticated user",
+    "to": "Export a codespace for the authenticated user",
+    "paramName": "codespace_name",
+    "reason": "Export needs codespace_name"
+  },
+  {
+    "from": "List codespaces for the authenticated user",
+    "to": "Update a codespace for the authenticated user",
+    "paramName": "codespace_name",
+    "reason": "Update needs codespace_name"
+  },
+  {
+    "from": "Create an issue",
+    "to": "Get an issue",
+    "paramName": "issue_number",
+    "reason": "Get issue needs issue_number from creation"
+  },
+  {
+    "from": "Create a pull request",
+    "to": "Get a pull request",
+    "paramName": "pull_number",
+    "reason": "Get PR needs pull_number from creation"
+  },
+  {
+    "from": "Create a blob",
+    "to": "Create a tree",
+    "paramName": "tree",
+    "reason": "Tree references blob SHA"
+  },
+  {
+    "from": "Create a tree",
+    "to": "Create a commit",
+    "paramName": "tree",
+    "reason": "Commit references tree SHA"
+  },
+  {
+    "from": "Create a commit",
+    "to": "Create a reference",
+    "paramName": "sha",
+    "reason": "Reference points to commit SHA"
+  },
+  {
+    "from": "Get a reference",
+    "to": "Update a reference",
+    "paramName": "sha",
+    "reason": "Update reference needs new SHA"
+  },
+  {
+    "from": "List matching references",
+    "to": "Delete a reference",
+    "paramName": "ref",
+    "reason": "Delete reference needs ref"
+  },
+  {
+    "from": "List self hosted runners for a repository",
+    "to": "Delete a self hosted runner from a repository",
+    "paramName": "runner_id",
+    "reason": "Delete needs runner_id"
+  },
+  {
+    "from": "List self hosted runners for an organization",
+    "to": "Delete a self hosted runner from an organization",
+    "paramName": "runner_id",
+    "reason": "Delete needs runner_id"
+  },
+  {
+    "from": "List packages for the authenticated user's namespace",
+    "to": "Delete a package for the authenticated user",
+    "paramName": "package_name",
+    "reason": "Delete needs package_name"
+  },
+  {
+    "from": "List packages for the authenticated user's namespace",
+    "to": "Restore a package for the authenticated user",
+    "paramName": "package_name",
+    "reason": "Restore needs package_name"
+  },
+  {
+    "from": "List owned package versions",
+    "to": "Delete a package version for the authenticated user",
+    "paramName": "package_version_id",
+    "reason": "Delete needs package_version_id"
+  },
+  {
+    "from": "List owned package versions",
+    "to": "Restore a package version for the authenticated user",
+    "paramName": "package_version_id",
+    "reason": "Restore needs package_version_id"
+  },
+  {
+    "from": "List organization members",
+    "to": "Get a user",
+    "paramName": "username",
+    "reason": "Get member details needs username"
+  },
+  {
+    "from": "List organization members",
+    "to": "Remove an organization member",
+    "paramName": "username",
+    "reason": "Remove needs username"
+  }
+]
