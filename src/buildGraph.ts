@@ -1,7 +1,6 @@
 import { Composio } from "@composio/core";
 import { writeFile } from "fs/promises";
 
-const COMPOSIO_API_KEY = "ak_2sEEfwRSLVn9fNmwz6BL";
 
 async function fetchTools(toolkit: string): Promise<any[]> {
   const composio = new Composio({ apiKey: COMPOSIO_API_KEY });
